@@ -1,0 +1,1 @@
+JoshArtFinder agent profile: a read-only bot that lists art for sale from a few UK shops for one person's personal use. It only searches catalogues (no carts, checkouts or purchases). Contact: test@gmail.com. profile.json is its UCP agent profile with the public key it signs requests with.
